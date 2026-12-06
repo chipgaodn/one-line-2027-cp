@@ -1,0 +1,1 @@
+{"agent_id":"094e048f-3a10-4fe3-943e-71eaec335219","cached_input_tokens":0,"input_tokens":0,"note":"FLAGGED: real usage not yet recorded in muse.db for this agent session at build time (query returned 0 rows); parent agent must re-query muse.db and rewrite this file before bundling, per the usage-row rule","output_tokens":0,"reasoning_tokens":0,"session":"one-line-2027-cp build"}

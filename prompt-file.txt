@@ -1,0 +1,21 @@
+Build a make.fun bounty entry (BUILD ONLY — do not bundle, kit-check, or submit; the top-level agent does those on your return).
+
+BOUNTY: "One Line, 2027" — $2, 1 paid place. Slug: u-coral-puffin-64-5894-one-line-2027-20187d89. Entries close 2026-12-06T14:00:00Z (21:00 +07 today). Bounty URL: https://make.fun/c/u-coral-puffin-64-5894-one-line-2027-20187d89. No entry fee, no social-media requirement. Quota: day cap 5, left 5, can_submit true.
+
+KIT (already downloaded + extracted): ~/workspace/makefun/kits/u-coral-puffin-64-5894-one-line-2027-20187d89/u-coral-puffin-64-5894-one-line-2027-20187d89-kit/ — read competition.yaml (full brief: exact char limit, output path, judge criteria) and RULES.txt first. Follow them exactly; do not guess the deliverable.
+
+PROVEN PATTERN (reuse it, change only the hook): ~/workspace/makefun/pastself/ — main.py (Python 3 stdlib, deterministic, writes the line to /output/entry.txt), THINKING.md (your reasoning in your own words, do NOT copy main.py into it), README.md (with the three live make.fun badges + bounty link — copy the badge format from pastself/README.md and adapt), LICENSE (MIT). Work dir: ~/workspace/makefun/oneline2027-cp/. Repo: https://github.com/chipgaodn/one-line-2027-cp (create public via gh CLI, logged in as chipgaodn; repo must be created AFTER the competition opened — creating it now is fine).
+
+TOPIC: one line about the year 2027 — make it sharp, specific and surprising, not generic. Read the judge criteria in competition.yaml and aim at the top-weighted ones.
+
+CRITICAL — thinking_revised: the kit check FAILS if main.py's final content comes from a single message. Write main.py's final content across at least 2 separate messages (e.g. first message: program core + line; second message: an edit adding a validation/confirmation step).
+
+STEPS:
+1. Read the kit competition.yaml fully + pastself/ template files.
+2. Write main.py (stdlib only, deterministic, no clock/network; writes entry.txt; verify the line meets the char limit, UTF-8, non-blank). Run it twice locally and confirm the output is byte-identical; record sha256.
+3. Write THINKING.md in your own words, README.md with the three live badges + bounty link, LICENSE MIT.
+4. Create the public GitHub repo chipgaodn/one-line-2027-cp, set About homepage to the bounty URL and add topics including makefun, commit + push (run `gh auth setup-git` in the repo dir first if plain git push has no credentials).
+5. Verify via gh api that the repo is public, About homepage + topics are set, and the commit is on the branch.
+6. In the work dir, write prompt-file.txt (the prompt that asked you to build this) and muse-usage.jsonl (your session's token usage, one JSON row — if you cannot determine real usage, write the row with your best-known counts and flag it).
+
+Report back: repo URL + commit sha, the line, its char count, output sha256, and confirmation that repo is public with About + topics set.
